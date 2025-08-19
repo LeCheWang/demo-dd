@@ -49,13 +49,38 @@ console.log(sum);
 //     //công việc
 // } while (điều kiện);
 
-let sum = 0;
-let i = 1;
+/*
+- break, continue
+- lũy thừa: **, Math.pow(cơ số, số mũ)
+- Các giá trị: 0, "", null, undefined, NaN, false ----> tương đương false
+- Các giá trị khác ----> tương đường true
+- function, các cách viết function
+- chuỗi, các phương thức xử lý chuỗi
+- các chuỗi đặc biệt: \n, \t, \b
+- String properties: length
+- các phương thức xử lý chuỗi (String method): 
+    replace, replaceAll, toUpperCase, toLowerCase
+    slice -> cắt chuỗi, được dùng với cả mảng
+    substring() -> giống slice
+    concat() -> nối chuỗi
+    trim() -> loại bỏ khoảng trắng ở đầu và cuối chuỗi
+    includes() -> kiểm tra chuỗi có chứa giá trị hay không
+    charAt(), charCodeAt()
+    split() -> chia chuỗi thành mảng 
+    join() -> nối mảng thành chuỗi
+    
+    String search: indexOf, lastIndexOf, startsWith(), endsWith()
+    Template String: ``, ${}
 
-do {
-    sum += i;
-    i++;
-} while (i <= 5);
+- Số, làm việc với số:
+    Number Method: toString(), parseInt(), parseFloat(), Number("123"), +
+*/
 
-console.log(sum);
+let a = "123";
+let b = a;
 
+console.log(b + 1);
+
+
+let c = Math.pow(b, 2);
+console.log(c);
